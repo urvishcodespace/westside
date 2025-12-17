@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* navbar */
+.bg-img{
+    background: url(../image/C2_04_1920X900_SHOP_DRESSES_ATHLEISURE_90d3fc86-4335-4ddc-8778-5bdad10f90bf.webp);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.bg-img .container label{
+    display: none;
+}
+.navbar .dropdown-menu .nav-content {
+    width: 175px;
+    height: auto;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.navbar .dropdown-menu .nav-image .nav-title {
+    /* font-size: 14px; */
+    font-weight: 500;
+}
+
+.navbar .dropdown-menu .nav-content .child-nav .linklist span {
+    font-weight: bold;
+    font-weight: 12px;
+}
+
+.navbar .dropdown-menu .nav-content .child-nav .linklist {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.navbar .dropdown-menu .nav-content .child-nav .txt-color {
+    font-size: 12px;
+    margin-bottom: 8px;
+    color: #514e4e;
+    font-weight: 400;
+}
+
+/* top navbar */
+.search-area .field {
+    width: auto;
+    height: auto;
+    border: 1px solid;
+    padding: 8px 0px;
+    padding-right: 100px;
+    padding-left: 10px;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+.search-area .field input{
+    background-color: transparent;
+}
+/* women dropdown */
+.women .dropdown-menu .nav-content {
+    width: 150px;
+    height: auto;
+}
+
+.women .dropdown-menu .nav-content .child-nav:hover{
+    /* text-decoration: underline; */
+}
+
+/* man dropdown */
+.man .dropdown-menu .nav-content {
+    width: 160px;
+    height: auto;
+}
+
+/* beauty dropdown */
+.beauty .dropdown-menu .nav-content {
+    width: 125px;
+    height: auto;
+}
+
+/* home dropdown */
+.home .dropdown-menu .nav-content {
+    width: 135px;
+    height: auto;
+}
+

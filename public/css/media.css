@@ -1,0 +1,57 @@
+/* `xxl` applies to x-large devices (large desktops, less than 1400px) */
+@media (max-width: 1400px) { 
+ 
+}
+
+/* `xl` applies to large devices (desktops, less than 1200px) */
+@media (max-width: 1200px) { 
+      /* top header */
+      .bg-img{
+        background: url(../image/C2_04_1920X900_SHOP_DRESSES_ATHLEISURE_90d3fc86-4335-4ddc-8778-5bdad10f90bf.webp);
+        width: auto;
+        height: auto;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .search-area{
+        display: none;
+    }
+
+    .bg-img .container .fa-heart{
+        display: none;
+    }
+    .bg-img .container .fa-bag-shopping{
+        display: none;
+    }
+    .bg-img .container span{
+        display: none;
+    }
+
+    .bg-img .container label{
+        display: block;
+    }
+
+    /* navbar */
+    /* .navbar .list-menu li{
+        display: none;
+    } */
+    .navbar .list-menu li{
+        display: none;
+    } 
+}
+
+/* `lg` applies to medium devices (tablets, less than 992px) */
+@media (max-width: 992px) {  }
+
+/* `md` applies to small devices (landscape phones,  less than 768px) */
+@media (max-width: 768px) { 
+    /* footer bottom*/
+    .footer-bottom .container {
+        justify-content: center;
+    }
+
+ }
+/* `sm` applies to x-small devices (portrait phones, less than 576px) */
+@media (max-width: 576px) {  }
